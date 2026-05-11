@@ -26,7 +26,7 @@ The launcher installs missing project dependencies, but it expects these system 
 Run with Gemini Live captions:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\start.ps1 -SttProvider gemini
+powershell -ExecutionPolicy Bypass -File .\scripts\dev.ps1 -SttProvider gemini
 ```
 
 Run without LFM:
@@ -41,11 +41,19 @@ Use the 1.6B Q8 LFM model:
 powershell -ExecutionPolicy Bypass -File .\scripts\dev.ps1 -LfmHf "LiquidAI/LFM2.5-VL-1.6B-GGUF:Q8_0" -LfmPort 8000
 ```
 
+Skip dependency checks after the first successful run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\dev.ps1 -SkipInstall
+```
+
 Run tests:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\test.ps1
 ```
+
+The older `scripts/start.ps1` launcher is kept as a fallback if you prefer separate terminal windows for each service.
 
 ## Why Not Docker First?
 

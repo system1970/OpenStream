@@ -4,12 +4,12 @@
   "version": "0.1.0",
   "description": "OBS-ready local creator tool for shader video, live captions, and Liquid AI subject-aware overlays.",
   "scripts": {
-    "dev": "npm --prefix frontend run dev",
+    "dev": "powershell -ExecutionPolicy Bypass -File scripts/dev.ps1",
     "dev:windows": "powershell -ExecutionPolicy Bypass -File scripts/dev.ps1",
     "start:windows": "powershell -ExecutionPolicy Bypass -File scripts/start.ps1",
     "test:windows": "powershell -ExecutionPolicy Bypass -File scripts/test.ps1",
-    "test": "npm --prefix frontend run test && python -m pytest backend/tests",
-    "build": "npm --prefix frontend run build"
+    "test": "powershell -ExecutionPolicy Bypass -File scripts/test.ps1",
+    "build": "bun --cwd frontend run build"
   },
   "workspaces": [
     "frontend"
