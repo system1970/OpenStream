@@ -1,0 +1,38 @@
+{
+  "name": "Default Dither Broadcast",
+  "scene": {
+    "width": 1920,
+    "height": 1080
+  },
+  "shader": {
+    "id": "greyscale-dither",
+    "uniforms": {
+      "pixelSize": 3,
+      "contrast": 1.08
+    }
+  },
+  "captions": {
+    "fontFamily": "IBM Plex Mono, ui-monospace, monospace",
+    "fontSize": 52,
+    "fontWeight": 700,
+    "textColor": "#f4f1e8",
+    "strokeColor": "#0d0f0f",
+    "strokeWidth": 8,
+    "backgroundColor": "rgba(13, 15, 15, 0.62)",
+    "maxLines": 2,
+    "align": "center",
+    "safeArea": 72
+  },
+  "overlays": [
+    {
+      "match": "codex",
+      "mode": "append",
+      "replacementText": " [{Codex Image}]"
+    }
+  ],
+  "vision": {
+    "enabled": true,
+    "sampleRateFps": 1,
+    "debugBoxes": true
+  }
+}
